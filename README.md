@@ -69,3 +69,6 @@ By default, the pipeline runs only the parallel version for faster execution. Re
 
 Use `--run-serial` to compare parallel vs. serial execution and generate a speedup report.
 
+## Paper
+A preprint is available [here](https://zenodo.org/records/19011374).
+
